@@ -1,5 +1,7 @@
 # GGUF Pair
 
+**[Try GGUF Pair in your browser](https://huggingface.co/spaces/jacklarmer/gguf-pair).** No Python install or sign-in needed. The Space checks files locally and includes a built-in example.
+
 A small offline command-line tool to check whether a llama.cpp text GGUF and a multimedia projector (`mmproj`) advertise different embedding widths. Use it when a folder contains several projectors, or before loading a large model with a projector you are not sure about.
 
 **Run with Python 3.8+**. No extra packages, network, GPU, or llama.cpp installation needed. Download `gguf_pair.py` or clone this repository.
